@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <section id="dim"></section>
+    <div id="main">
+      <div id="header">
+        <div id="left_part">
+        </div>
+        <div id="right_part">
+          <span>Sign up</span>
+          <span>Log in</span>
+          <div class="background_wrapper" id="compass_icon"></div>
+          <div
+            class="background_wrapper"
+            id="search_icon"
+            onclick="OpenSearch()"
+          ></div>
+        </div>
+        <form name="searchForm" id="searchForm">
+          <input name="city" id="getWeather" required />
+          <button type="button" onclick="SearchCity()">Search</button>
+        </form>
+      </div>
+      <div class="background_wrapper_right" id="current_info">
+        <span id="current_temp"></span>
+        <span id="tempSign">°C</span>
+        <div class="condition_block">
+          <img id="condition_img" src="" alt="condition_icon" />
+          <span id="condition_title"></span>
+        </div>
+        <span id="city_name"></span>
+      </div>
+      <div class="background_wrapper_right" id="forecast">
+        <span>Next day weather</span>
+        <span id="next_day_date"></span>
+        <div id="min_max_temp">
+          <sub>Max</sub>
+          <span class="forecast_temp" id="max_temp"></span>
+          <sub>Min</sub>
+          <span class="forecast_temp"  id="min_temp"></span>
+          <div class="condition_block">
+            <img id="forecast_condition_img" src="" alt="forecast_condition_icon">
+            <span id="forecast_title"></span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="index.js"></script>
+  </body>
+</html>
